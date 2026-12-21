@@ -1,6 +1,8 @@
 ## Hi, I'm Eslam Abdelghaffar El-Essawi 👋
 
-**Senior Flutter Engineer · Mobile Lead @ Kwealth (Remote)**
+**Senior Flutter Engineer · Senior Mobile Developer @ Kwealth (Remote) · Co-founder @ [Mudawy](https://mudawy.com)**
+
+📱 **Portfolio: [eslam-elesawy.vercel.app](https://eslam-elesawy.vercel.app)**, built as a phone. Tap it, or just scroll.
 
 I build fast, reliable cross-platform apps for iOS and Android with Flutter. I have 4+ years in the field and 20 delivered apps across healthtech, edtech, real estate, logistics, e-commerce and investment.
 
@@ -24,14 +26,18 @@ I build fast, reliable cross-platform apps for iOS and Android with Flutter. I h
 
 ## 💼 Experience
 
-**Mobile Lead · Kwealth (Remote, Saudi Arabia) · Aug 2025 – Present**
+**Co-founder · [Mudawy](https://mudawy.com) (Egypt) · Aug 2026 – Present**
+
+- Offline-first clinic management app for doctors in Egypt, Arabic-first: device-bound offline activation with HMAC-signed codes, an encrypted local database (Drift on SQLCipher), sync between clinic stations, and a 560-test suite with 98.5% domain-layer coverage.
+
+**Senior Mobile Developer · Kwealth (Remote, Saudi Arabia) · Aug 2025 – Present**
 
 - **K-Wealth** ([Google Play](https://play.google.com/store/apps/details?id=sa.kwealth.kwealth) · [App Store](https://apps.apple.com/us/app/k-wealth/id6756008307)): live Saudi Exchange bid/ask streams at 3,000+ updates per second, interactive TradingView charts driven from native Flutter controls, AI assistant chat over WebSocket, in-app subscriptions and iPad layouts.
-- **Kwealth Learn (LMS):** built alone with lesson video playback, progress tracking, quizzes, certificates, gamification and an AI recommendation chat, in English and Arabic.
+- **Kwealth Learn** ([Google Play](https://play.google.com/store/apps/details?id=sa.kwealth.lms) · [App Store](https://apps.apple.com/app/id6800794108)): built alone with lesson video playback, progress tracking, quizzes, certificates, gamification and an AI recommendation chat, in English and Arabic.
 
 **Mid-level Flutter Developer · Nuwas · Oct 2023 – Aug 2025**
 
-- Shipped Keraa (real estate) and Nuwas Diagnoses (AI-assisted diagnostics), contributed to an internal SDK and Flame games, and set up CI/CD with Bitbucket Pipelines.
+- Built **Keraa** ([Google Play](https://play.google.com/store/apps/details?id=sa.kera.android) · [App Store](https://apps.apple.com/app/id6479405610)), a Saudi property and lease management app, from the first line of code. Shipped Nuwas Diagnoses (AI-assisted diagnostics), contributed to an internal SDK and Flame games, and set up CI/CD with Bitbucket Pipelines.
 
 **Junior Flutter Developer · Queen Tech Solutions · Aug 2022 – Oct 2023**
 
@@ -41,11 +47,11 @@ I build fast, reliable cross-platform apps for iOS and Android with Flutter. I h
 
 | Project | Domain | Highlights |
 | --- | --- | --- |
-| 📈 K-Wealth | Investment | 3,000+ updates/sec real-time streams, TradingView bridge, AI chat |
-| 🎓 Kwealth Learn | EdTech | Sole developer, video lessons, progress tracking, AI recommendations |
-| 🩺 Mudawy | HealthTech (side project) | Offline-first clinic app, encrypted local DB (Drift + SQLCipher), HMAC-signed activation |
-| 🏥 100 Million Seha | HealthTech (freelance) | Screenings, bookings and results for Egypt's Ministry of Health initiative |
-| 🏠 Keraa | Real Estate | Listings, bookings, bills and maintenance requests |
+| 📈 [K-Wealth](https://apps.apple.com/us/app/k-wealth/id6756008307) | Investment | 3,000+ updates/sec real-time streams, TradingView bridge, AI chat |
+| 🎓 [Kwealth Learn](https://apps.apple.com/app/id6800794108) | EdTech | Sole developer, video lessons, progress tracking, AI recommendations |
+| 🩺 [Mudawy](https://mudawy.com) | HealthTech (co-founder) | Offline-first clinic app, encrypted local DB (Drift + SQLCipher), HMAC-signed activation |
+| 🏥 [100 Million Seha](https://play.google.com/store/apps/details?id=eg.millionseha.app) | HealthTech (freelance) | Screenings, bookings and results for Egypt's Ministry of Health initiative |
+| 🏠 [Keraa](https://apps.apple.com/app/id6479405610) | Real Estate | Built from scratch: lease contracts, Ejar sync, invoices and maintenance |
 | 🤖 Nuwas Diagnoses | AI / Services | AI-assisted diagnostics and repair service matching |
 | 🦉 E-Owl | EdTech / ML | Facial emotion recognition for student engagement, Google Solution Challenge Top 10 |
 
@@ -64,4 +70,4 @@ B.Sc. Computer Science, Future Academy, Higher Future Institute for Specialized 
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/eslam-elesawy/) · eslam5elesawy@gmail.com
+[Portfolio](https://eslam-elesawy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/eslam-elesawy/) · eslam5elesawy@gmail.com
