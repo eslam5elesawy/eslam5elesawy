@@ -1,8 +1,20 @@
-## Hi, I'm Eslam Abdelghaffar El-Essawi 👋
+<div align="center">
 
-**Senior Flutter Engineer · Senior Mobile Developer @ Kwealth (Remote) · Co-founder @ [Mudawy](https://mudawy.com)**
+# Hi, I'm Eslam El-Essawi 👋
 
-📱 **Portfolio: [eslam-elesawy.vercel.app](https://eslam-elesawy.vercel.app)**, built as a phone. Tap it, or just scroll.
+### Senior Flutter Engineer · Senior Mobile Developer @ Kwealth · Co-founder of [Mudawy](https://mudawy.com) · Real-time Apps
+
+<p>
+  <a href="https://eslam-elesawy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-EslamOS-3fa9a4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0c2b29" alt="Portfolio: EslamOS"></a>
+  <a href="https://www.linkedin.com/in/eslam-elesawy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:eslam5elesawy@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Cairo,_Egypt-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Cairo, Egypt">
+  <img src="https://img.shields.io/badge/Open_to-Remote-22c55e?style=for-the-badge" alt="Open to remote">
+</p>
+
+</div>
+
+---
 
 I build fast, reliable cross-platform apps for iOS and Android with Flutter. I have 4+ years in the field and 20 delivered apps across healthtech, edtech, real estate, logistics, e-commerce and investment.
 
