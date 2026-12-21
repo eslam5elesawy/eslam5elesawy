@@ -2,7 +2,7 @@
 
 # Hi, I'm Eslam El-Essawi 👋
 
-### Senior Flutter Engineer · Senior Mobile Developer @ Kwealth · Co-founder of [Mudawy](https://mudawy.com) · Real-time Apps
+### Senior Flutter Engineer · Senior Mobile Developer || Co-founder of [Mudawy](https://mudawy.com) · Real-time Apps
 
 <p>
   <a href="https://eslam-elesawy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-EslamOS-3fa9a4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0c2b29" alt="Portfolio: EslamOS"></a>
@@ -19,7 +19,7 @@
 I build fast, reliable cross-platform apps for iOS and Android with Flutter. I have 4+ years in the field and 20 delivered apps across healthtech, edtech, real estate, logistics, e-commerce and investment.
 
 - ⚡ **Real-time performance:** I handle live bid/ask streams of 3,000+ updates per second on mobile with no dropped frames, using batched updates and background isolates.
-- 📱 **Ownership:** I'm the sole mobile engineer at Kwealth and built both of its apps end to end: a stock market app and an LMS app.
+- 📱 **Ownership:** As the sole mobile engineer at Kwealth, I built both of its apps end to end: a stock market app and an LMS app.
 - 🏗️ **Architecture:** Clean Architecture (feature-first), BLoC, get_it and go_router, with unit, widget and integration tests.
 - 🚀 **Delivery:** CI/CD with GitHub Actions and Bitbucket Pipelines, shipping builds to testers through Firebase App Distribution.
 - 🏆 My graduation project placed in the **Top 10 globally** at the Google Solution Challenge.
@@ -40,9 +40,9 @@ I build fast, reliable cross-platform apps for iOS and Android with Flutter. I h
 
 **Co-founder · [Mudawy](https://mudawy.com) (Egypt) · Aug 2026 – Present**
 
-- Offline-first clinic management app for doctors in Egypt, Arabic-first: device-bound offline activation with HMAC-signed codes, an encrypted local database (Drift on SQLCipher), sync between clinic stations, and a 560-test suite with 98.5% domain-layer coverage.
+- Offline-first **Flutter desktop app** for clinic management, for doctors in Egypt, Arabic-first: device-bound offline activation with HMAC-signed codes, an encrypted local database (Drift on SQLCipher), sync between clinic stations, and a 560-test suite with 98.5% domain-layer coverage.
 
-**Senior Mobile Developer · Kwealth (Remote, Saudi Arabia) · Aug 2025 – Present**
+**Senior Mobile Developer · Kwealth (Remote, Saudi Arabia) · Aug 2025 – Dec 2026**
 
 - **K-Wealth** ([Google Play](https://play.google.com/store/apps/details?id=sa.kwealth.kwealth) · [App Store](https://apps.apple.com/us/app/k-wealth/id6756008307)): live Saudi Exchange bid/ask streams at 3,000+ updates per second, interactive TradingView charts driven from native Flutter controls, AI assistant chat over WebSocket, in-app subscriptions and iPad layouts.
 - **Kwealth Learn** ([Google Play](https://play.google.com/store/apps/details?id=sa.kwealth.lms) · [App Store](https://apps.apple.com/app/id6800794108)): built alone with lesson video playback, progress tracking, quizzes, certificates, gamification and an AI recommendation chat, in English and Arabic.
@@ -61,7 +61,7 @@ I build fast, reliable cross-platform apps for iOS and Android with Flutter. I h
 | --- | --- | --- |
 | 📈 [K-Wealth](https://apps.apple.com/us/app/k-wealth/id6756008307) | Investment | 3,000+ updates/sec real-time streams, TradingView bridge, AI chat |
 | 🎓 [Kwealth Learn](https://apps.apple.com/app/id6800794108) | EdTech | Sole developer, video lessons, progress tracking, AI recommendations |
-| 🩺 [Mudawy](https://mudawy.com) | HealthTech (co-founder) | Offline-first clinic app, encrypted local DB (Drift + SQLCipher), HMAC-signed activation |
+| 🩺 [Mudawy](https://mudawy.com) | HealthTech (co-founder) | Offline-first Flutter desktop clinic app, encrypted local DB (Drift + SQLCipher), HMAC-signed activation |
 | 🏥 [100 Million Seha](https://play.google.com/store/apps/details?id=eg.millionseha.app) | HealthTech (freelance) | Screenings, bookings and results for Egypt's Ministry of Health initiative |
 | 🏠 [Keraa](https://apps.apple.com/app/id6479405610) | Real Estate | Built from scratch: lease contracts, Ejar sync, invoices and maintenance |
 | 🤖 Nuwas Diagnoses | AI / Services | AI-assisted diagnostics and repair service matching |
